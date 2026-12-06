@@ -1,0 +1,178 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(6px); }
+    }
+    @keyframes crystalSpin {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      50% { transform: rotate(8deg) scale(1.03); }
+    }
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-420px); opacity: 0; }
+      25% { opacity: 0.45; }
+      75% { opacity: 0.45; }
+      100% { transform: translateX(1300px); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.45; r: 3.5; }
+      50% { opacity: 1; r: 5; }
+    }
+    .float-card { animation: floatSlow 6s ease-in-out infinite; }
+    .float-pill-1 { animation: floatSlow 5.2s ease-in-out infinite; }
+    .float-pill-2 { animation: floatReverse 5.8s ease-in-out infinite; }
+    .crystal-emblem { transform-origin: 170px 180px; animation: crystalSpin 7s ease-in-out infinite; }
+    .shimmer-bar { animation: shimmerSweep 6.5s ease-in-out infinite; }
+    .pulse-dot { animation: pulseDot 2.4s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070913" />
+      <stop offset="50%" stop-color="#0B1126" />
+      <stop offset="100%" stop-color="#06141F" />
+    </linearGradient>
+
+    <radialGradient id="orbIndigo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbMint" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="glassCardFill" x1="60" y1="36" x2="1140" y2="324" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11" />
+      <stop offset="50%" stop-color="#A5F3FC" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.09" />
+    </linearGradient>
+
+    <linearGradient id="glassBorder" x1="60" y1="36" x2="1140" y2="324" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42" />
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="295" y1="100" x2="680" y2="185" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#A5B4FC" />
+    </linearGradient>
+
+    <linearGradient id="shimmerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="1200" height="360" rx="24" />
+    </clipPath>
+
+    <clipPath id="cardClip">
+      <rect x="44" y="34" width="1112" height="292" rx="22" />
+    </clipPath>
+
+    <g id="heroArm">
+      <line x1="170" y1="180" x2="170" y2="124" />
+      <path d="M158 142L170 153L182 142" />
+    </g>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <rect width="1200" height="360" fill="url(#stageBg)" />
+
+    <!-- Animated ambient aurora orbs -->
+    <circle cx="230" cy="110" r="240" fill="url(#orbIndigo)">
+      <animate attributeName="cx" values="210;290;210" dur="11s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="100;150;100" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="930" cy="255" r="260" fill="url(#orbCyan)">
+      <animate attributeName="cx" values="950;850;950" dur="13s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="260;205;260" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="620" cy="60" r="190" fill="url(#orbMint)">
+      <animate attributeName="cx" values="590;680;590" dur="14s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Subtle starfield dots -->
+    <g fill="#E2E8F0">
+      <circle cx="110" cy="52" r="1.4" opacity="0.5"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.5s" repeatCount="indefinite" /></circle>
+      <circle cx="480" cy="28" r="1.2" opacity="0.4"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="4.2s" repeatCount="indefinite" /></circle>
+      <circle cx="810" cy="48" r="1.5" opacity="0.55"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.1s" repeatCount="indefinite" /></circle>
+      <circle cx="1085" cy="75" r="1.3" opacity="0.45"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.8s" repeatCount="indefinite" /></circle>
+      <circle cx="1010" cy="312" r="1.4" opacity="0.4"><animate attributeName="opacity" values="0.2;0.75;0.2" dur="3.9s" repeatCount="indefinite" /></circle>
+    </g>
+
+    <!-- Main frosted glass container -->
+    <g clip-path="url(#cardClip)">
+      <rect x="44" y="34" width="1112" height="292" rx="22" fill="url(#glassCardFill)" />
+      <!-- Shimmer light sweep -->
+      <g class="shimmer-bar">
+        <polygon points="0,34 180,34 60,326 -120,326" fill="url(#shimmerGrad)" />
+      </g>
+    </g>
+    <rect x="44" y="34" width="1112" height="292" rx="22" stroke="url(#glassBorder)" stroke-width="1.5" />
+
+    <!-- Left emblem housing -->
+    <g class="float-card">
+      <rect x="92" y="102" width="156" height="156" rx="36" fill="#0B1022" fill-opacity="0.82" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.5" />
+      <path d="M170 116L225 148V212L170 244L115 212V148L170 116Z" fill="#FFFFFF" fill-opacity="0.09" stroke="#A5F3FC" stroke-opacity="0.35" stroke-width="1.5" stroke-linejoin="round" />
+
+      <g class="crystal-emblem" stroke="#F0F9FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+        <use href="#heroArm" />
+        <use href="#heroArm" transform="rotate(60 170 180)" />
+        <use href="#heroArm" transform="rotate(120 170 180)" />
+        <use href="#heroArm" transform="rotate(180 170 180)" />
+        <use href="#heroArm" transform="rotate(240 170 180)" />
+        <use href="#heroArm" transform="rotate(300 170 180)" />
+      </g>
+      <path d="M170 163L184.7 171.5V188.5L170 197L155.3 188.5V171.5L170 163Z" fill="#FFFFFF" />
+      <path d="M170 169L179.5 174.5V185.5L170 191L160.5 185.5V174.5L170 169Z" fill="#22D3EE" fill-opacity="0.65" />
+    </g>
+
+    <!-- Status badge -->
+    <g>
+      <rect x="296" y="78" width="174" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.22" />
+      <circle class="pulse-dot" cx="315" cy="93" r="4" fill="#22D3EE" />
+      <text x="329" y="98" fill="#E0F2FE" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">GLASS OS · MV3</text>
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="294" y="166" fill="url(#titleGrad)" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5">FrostOS</text>
+    <text x="296" y="204" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" font-weight="500">
+      A frosted-glass New Tab OS with adaptive themes, live scenes &amp; Focus HUD.
+    </text>
+
+    <!-- Animated floating feature pills -->
+    <g class="float-pill-1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600">
+      <rect x="296" y="236" width="166" height="36" rx="18" fill="#818CF8" fill-opacity="0.18" stroke="#818CF8" stroke-opacity="0.5" />
+      <text x="316" y="259" fill="#E0E7FF">3 Glass Atmospheres</text>
+
+      <rect x="476" y="236" width="142" height="36" rx="18" fill="#22D3EE" fill-opacity="0.15" stroke="#22D3EE" stroke-opacity="0.45" />
+      <text x="496" y="259" fill="#CFFAFE">12 Clock Styles</text>
+    </g>
+
+    <g class="float-pill-2" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600">
+      <rect x="632" y="236" width="148" height="36" rx="18" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.45" />
+      <text x="652" y="259" fill="#D1FAE5">Dev Focus HUD</text>
+
+      <rect x="794" y="236" width="148" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.28" />
+      <text x="815" y="259" fill="#F8FAFC">12 AI Agents</text>
+
+      <rect x="956" y="236" width="150" height="36" rx="18" fill="#F472B6" fill-opacity="0.14" stroke="#F472B6" stroke-opacity="0.42" />
+      <text x="976" y="259" fill="#FCE7F3">Live Canvas FX</text>
+    </g>
+  </g>
+</svg>

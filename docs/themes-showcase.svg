@@ -1,0 +1,128 @@
+<svg width="1200" height="270" viewBox="0 0 1200 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes cardFloat1 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes cardFloat2 {
+      0%, 100% { transform: translateY(-3px); }
+      50% { transform: translateY(5px); }
+    }
+    @keyframes cardFloat3 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.85; }
+    }
+    .card-1 { animation: cardFloat1 5.5s ease-in-out infinite; }
+    .card-2 { animation: cardFloat2 6.2s ease-in-out infinite; }
+    .card-3 { animation: cardFloat3 5.8s ease-in-out infinite; }
+    .glow-pulse { animation: glowPulse 4s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <!-- Card 1: Obsidian -->
+    <linearGradient id="obsBg" x1="20" y1="16" x2="380" y2="254" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070913" />
+      <stop offset="100%" stop-color="#0E1428" />
+    </linearGradient>
+    <radialGradient id="obsOrb1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="obsOrb2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip1"><rect x="20" y="18" width="366" height="234" rx="20" /></clipPath>
+
+    <!-- Card 2: Aurora -->
+    <linearGradient id="aurBg" x1="417" y1="16" x2="783" y2="254" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#041114" />
+      <stop offset="100%" stop-color="#081C24" />
+    </linearGradient>
+    <radialGradient id="aurOrb1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="aurOrb2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip2"><rect x="417" y="18" width="366" height="234" rx="20" /></clipPath>
+
+    <!-- Card 3: Frosted -->
+    <linearGradient id="froBg" x1="814" y1="16" x2="1180" y2="254" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DBEAFE" />
+      <stop offset="100%" stop-color="#EEF2FF" />
+    </linearGradient>
+    <radialGradient id="froOrb1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="froOrb2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip3"><rect x="814" y="18" width="366" height="234" rx="20" /></clipPath>
+  </defs>
+
+  <!-- CARD 1: OBSIDIAN -->
+  <g class="card-1">
+    <g clip-path="url(#clip1)">
+      <rect x="20" y="18" width="366" height="234" rx="20" fill="url(#obsBg)" />
+      <circle class="glow-pulse" cx="95" cy="70" r="130" fill="url(#obsOrb1)" />
+      <circle class="glow-pulse" cx="315" cy="200" r="130" fill="url(#obsOrb2)" />
+      <rect x="42" y="42" width="322" height="186" rx="16" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18" />
+    </g>
+    <rect x="20" y="18" width="366" height="234" rx="20" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <rect x="60" y="60" width="84" height="24" rx="12" fill="#818CF8" fill-opacity="0.25" stroke="#818CF8" stroke-opacity="0.55" />
+    <text x="102" y="76" fill="#E0E7FF" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle">OBSIDIAN</text>
+    <text x="60" y="128" fill="#F8FAFC" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="800">Deep Slate</text>
+    <text x="60" y="154" fill="#94A3B8" font-family="Segoe UI, Inter, sans-serif" font-size="13.5">High-contrast dark glass &amp; iris glow</text>
+    <circle cx="70" cy="194" r="9" fill="#818CF8" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="96" cy="194" r="9" fill="#22D3EE" />
+    <circle cx="122" cy="194" r="9" fill="#0F172A" stroke="#FFFFFF" stroke-opacity="0.3" />
+    <text x="275" y="198" fill="#CBD5E1" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Blur: 22px</text>
+  </g>
+
+  <!-- CARD 2: AURORA -->
+  <g class="card-2">
+    <g clip-path="url(#clip2)">
+      <rect x="417" y="18" width="366" height="234" rx="20" fill="url(#aurBg)" />
+      <circle class="glow-pulse" cx="495" cy="75" r="135" fill="url(#aurOrb1)" />
+      <circle class="glow-pulse" cx="715" cy="195" r="135" fill="url(#aurOrb2)" />
+      <rect x="439" y="42" width="322" height="186" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.2" />
+    </g>
+    <rect x="417" y="18" width="366" height="234" rx="20" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.5" />
+    <rect x="457" y="60" width="80" height="24" rx="12" fill="#10B981" fill-opacity="0.24" stroke="#34D399" stroke-opacity="0.55" />
+    <text x="497" y="76" fill="#D1FAE5" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle">AURORA</text>
+    <text x="457" y="128" fill="#F0FDF4" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="800">Northern Mist</text>
+    <text x="457" y="154" fill="#99F6E4" font-family="Segoe UI, Inter, sans-serif" font-size="13.5">Emerald &amp; sky-cyan atmospheric glass</text>
+    <circle cx="467" cy="194" r="9" fill="#34D399" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="493" cy="194" r="9" fill="#0EA5E9" />
+    <circle cx="519" cy="194" r="9" fill="#041114" stroke="#FFFFFF" stroke-opacity="0.3" />
+    <text x="672" y="198" fill="#CCFBF1" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Blur: 34px</text>
+  </g>
+
+  <!-- CARD 3: FROSTED -->
+  <g class="card-3">
+    <g clip-path="url(#clip3)">
+      <rect x="814" y="18" width="366" height="234" rx="20" fill="url(#froBg)" />
+      <circle class="glow-pulse" cx="890" cy="70" r="130" fill="url(#froOrb1)" />
+      <circle class="glow-pulse" cx="1110" cy="200" r="130" fill="url(#froOrb2)" />
+      <rect x="836" y="42" width="322" height="186" rx="16" fill="#FFFFFF" fill-opacity="0.54" stroke="#FFFFFF" stroke-opacity="0.88" />
+    </g>
+    <rect x="814" y="18" width="366" height="234" rx="20" stroke="#6366F1" stroke-opacity="0.38" stroke-width="1.5" />
+    <rect x="854" y="60" width="82" height="24" rx="12" fill="#6366F1" fill-opacity="0.16" stroke="#6366F1" stroke-opacity="0.45" />
+    <text x="895" y="76" fill="#312E81" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle">FROSTED</text>
+    <text x="854" y="128" fill="#0F172A" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="800">Daylight Ice</text>
+    <text x="854" y="154" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="13.5">Luminous bright-ice translucent glass</text>
+    <circle cx="864" cy="194" r="9" fill="#6366F1" stroke="#0F172A" stroke-width="1.5" />
+    <circle cx="890" cy="194" r="9" fill="#F472B6" />
+    <circle cx="916" cy="194" r="9" fill="#DBEAFE" stroke="#0F172A" stroke-opacity="0.25" />
+    <text x="1069" y="198" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Blur: 10px</text>
+  </g>
+</svg>
