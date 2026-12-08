@@ -6,6 +6,7 @@ export default defineConfig({
   manifest: {
     name: 'FrostOS',
     description: 'Frosted-glass New Tab OS with adaptive wallpaper themes, live scenes, custom clocks, Focus HUD, and quick launchers.',
+    homepage_url: 'https://github.com/Hunny-785951/FrostOS-',
     permissions: ['storage', 'bookmarks'],
   },
   webExt: {
